@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the full RK Footwear collection of handcrafted formal shoes.">
+    <title>Products | RK Footwear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="catalog-page">
+    <div class="announcement-bar">
+        <p>HANDCRAFTED ELEGANCE | DISCOVER THE RK COLLECTION</p>
+    </div>
+
+    <header class="header">
+        <div class="navbar">
+            <div class="logo"><a href="index.html#home">RK FOOTWEAR</a></div>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about">About Us</a>
+                <a href="products.html" aria-current="page">Products</a>
+                <a href="index.html#craftsmanship">Craftsmanship</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+            <div class="header-action">
+                <a href="#product-grid">Explore Products</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog-hero">
+            <div class="catalog-hero-content">
+                <p class="hero-subtitle">THE RK FOOTWEAR COLLECTION</p>
+                <h1>Find the pair that feels like you.</h1>
+                <p>Explore handcrafted styles made for polished days, special occasions, and everything in between.</p>
+                <a class="catalog-hero-link" href="#product-grid">Browse all products <span aria-hidden="true">↓</span></a>
+            </div>
+        <div class="catalog-hero-art" aria-hidden="true"><img src="images/shoe-17.jpeg" alt=""></div>
+        </section>
+
+        <section class="catalog-section" id="product-grid">
+            <div class="section-heading">
+                <p>SHOP THE COLLECTION</p>
+                <h2>Everyday polish. Lasting comfort.</h2>
+                <p>Choose a style, find your size, and contact us directly for details.</p>
+            </div>
+
+            <div class="catalog-toolbar">
+                <label class="catalog-search">
+                    <span>Search products</span>
+                    <input id="product-search" type="search" placeholder="Try “Oxford” or “leather”" autocomplete="off">
+                </label>
+                <label class="catalog-sort">
+                    <span>Sort by</span>
+                    <select id="product-sort">
+                        <option value="featured">Featured</option>
+                        <option value="price-ascending">Price: low to high</option>
+                        <option value="price-descending">Price: high to low</option>
+                        <option value="name-ascending">Name: A to Z</option>
+                    </select>
+                </label>
+            </div>
+
+            <div class="catalog-categories" id="product-categories" role="group" aria-label="Filter products by style"></div>
+
+            <p class="catalog-results" id="product-results" aria-live="polite">Loading the collection…</p>
+            <div class="featured-products catalog-products" id="all-products" aria-label="Available products">
+                <p>Loading our collection...</p>
+            </div>
+        </section>
+
+        <section class="catalog-note">
+            <p>Need help choosing?</p>
+            <h2>We’re happy to help you find your fit.</h2>
+            <a href="index.html#contact">Talk to our team</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <h2>RK FOOTWEAR</h2>
+                <p>Timeless footwear.<br>Crafted with care.</p>
+            </div>
+            <div class="footer-navigation">
+                <h3>Quick Links</h3>
+                <a href="index.html#home">Home</a>
+                <a href="index.html#about">About Us</a>
+                <a href="products.html">Products</a>
+                <a href="index.html#craftsmanship">Craftsmanship</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+          
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 RK Footwear. All Rights Reserved.</p>
+            <p>Designed with elegance.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
